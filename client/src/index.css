@@ -1,0 +1,19 @@
+
+/* Remove default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global page styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #172554;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
